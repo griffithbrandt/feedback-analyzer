@@ -1,0 +1,21 @@
+id,feedback,source,date
+1,"The checkout process froze twice during our Saturday rush. We had a line of 10+ customers and had to restart the whole terminal. This is unacceptable for a busy restaurant.",App Review,2025-01-15
+2,"Love the new inventory tracking feature! It's saved me at least 3 hours a week on manual counting. Finally feels like this system was built for small businesses.",Support Survey,2025-01-14
+3,"Why can't I split a payment between cash and card? My customers ask for this literally every day. Every other POS system has this.",Feature Request Form,2025-01-13
+4,"The daily sales report emails are great but I wish I could customize which metrics are included. I don't need to see every single line item - just give me the summary.",Support Survey,2025-01-12
+5,"Register crashed 3 times today. Each time it happened during a card tap payment. Running version 4.2.1 on iPad Air. Losing sales because of this.",Support Ticket,2025-01-11
+6,"Took me 20 minutes to figure out how to add a new employee to the system. The permissions screen is so confusing - too many options and no explanations for what each one does.",App Review,2025-01-10
+7,"Just want to say your customer support team is incredible. Marcus helped me set up my entire menu in under an hour. Best onboarding experience I've had with any software.",Support Survey,2025-01-09
+8,"PLEASE add support for kitchen display screens. We're a pizza shop doing 200+ orders a day and printing paper tickets is killing us. Would gladly pay extra for this.",Feature Request Form,2025-01-08
+9,"The tip prompt screen is awkward. Customers feel pressured when the suggested amounts start at 20%. I've had multiple regulars complain. Let us customize the default tip percentages.",App Review,2025-01-07
+10,"Offline mode doesn't work reliably. We're in a rural area with spotty internet. When it goes down, half our transactions don't sync back properly. Found duplicate charges on 3 customers last week.",Support Ticket,2025-01-06
+11,"Switching from our old register to this system was the best decision we made last year. Sales reporting alone has helped us identify our best-selling items and optimize our menu.",Support Survey,2025-01-05
+12,"The barcode scanner integration is painfully slow. There's like a 2-second delay between scan and the item appearing on screen. For a retail store doing hundreds of scans a day this adds up.",Support Ticket,2025-01-04
+13,"Would love a loyalty program feature built directly into the POS. Right now I'm using a separate app and it's a mess trying to keep everything in sync.",Feature Request Form,2025-01-03
+14,"Why did the UI change again?? I just trained my whole staff on the old layout and now everything is in a different place. Please stop moving things around without warning us.",App Review,2025-01-02
+15,"The analytics dashboard is honestly better than some enterprise tools I've used at my corporate job. Being able to see real-time sales by hour is a game changer for staffing decisions.",Support Survey,2025-01-01
+16,"Need better multi-location support. Managing 3 stores from one account is a nightmare. Inventory doesn't sync between locations and I can't see consolidated reports.",Feature Request Form,2024-12-30
+17,"Card reader keeps disconnecting from Bluetooth every 30 minutes or so. Have to re-pair it each time. Using the standard reader that came in the starter kit.",Support Ticket,2024-12-29
+18,"The invoicing feature is clean and professional. My B2B clients actually commented on how legit the invoices look. Small thing but it matters for credibility.",Support Survey,2024-12-28
+19,"Please for the love of god add a search function to the product catalog. I have 400+ items and scrolling through categories to find one thing is driving my staff insane.",Feature Request Form,2024-12-27
+20,"Accidentally processed a refund twice because there's no confirmation dialog. Just one tap and boom - double refund. Need an 'are you sure?' prompt for refunds over a certain amount.",Support Ticket,2024-12-26

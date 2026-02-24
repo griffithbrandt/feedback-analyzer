@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+_debug_response.txt
+.venv/
+venv/
